@@ -1,0 +1,8 @@
+# Ignore everything in this directory
+*
+# But don't ignore the .gitignore file itself
+!.gitignore
+# Exclude the specific files we DO want to track
+!streamlit_app.py
+!core3.py
+!requirements.txt
